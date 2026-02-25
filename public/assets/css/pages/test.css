@@ -1,0 +1,2 @@
+/* Page-specific overrides for test.php */
+body { color: var(--text); }

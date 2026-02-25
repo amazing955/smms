@@ -1,0 +1,6 @@
+/* Accountant dashboard styles */
+body { color: var(--text); background:var(--bg); }
+.finance-kpis{display:flex;gap:12px;flex-wrap:wrap}
+.finance-card{background:var(--surface);padding:12px;border-radius:8px;box-shadow:var(--shadow-sm)}
+.balance-positive{color:var(--success)}
+.balance-negative{color:var(--danger)}

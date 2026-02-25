@@ -1,0 +1,5 @@
+/* Manage suppliers styles */
+body { color: var(--text); background:var(--bg); }
+.suppliers-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px }
+.supplier-card { background:var(--surface); padding:12px; border-radius:8px; box-shadow:var(--shadow-sm) }
+.supplier-card h4{margin:0 0 6px}

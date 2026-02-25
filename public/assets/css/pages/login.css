@@ -1,0 +1,8 @@
+/* Login page styles */
+body { color: var(--text); background: var(--bg); }
+.auth-wrap { display:flex; align-items:center; justify-content:center; min-height:80vh; padding:24px; }
+.auth-card { width:100%; max-width:420px; padding:24px; box-shadow:var(--shadow-sm); border-radius:8px; background:var(--surface); }
+.auth-card h2{margin-top:0;margin-bottom:8px}
+.form-group input, .form-group select, .form-group textarea { width:100%; padding:10px 12px; border:1px solid var(--muted); border-radius:6px; background:transparent; color:var(--text); }
+.btn.primary { background:var(--accent); color:#fff; border-radius:6px; padding:10px 14px; display:inline-block; text-decoration:none; }
+.forgot-link{display:inline-block;margin-top:10px;color:var(--muted);}

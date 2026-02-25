@@ -1,0 +1,6 @@
+/* Dashboard overview styles */
+body { color: var(--text); background:var(--bg); }
+.kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; margin:18px 0; }
+.kpi { background:var(--surface); padding:18px; border-radius:8px; box-shadow:var(--shadow-sm); }
+.kpi h3{margin:0;font-size:20px}
+.kpi p{margin:6px 0 0;color:var(--muted)}

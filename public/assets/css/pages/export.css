@@ -1,0 +1,2 @@
+/* Page-specific overrides for export.php */
+body { color: var(--text); }

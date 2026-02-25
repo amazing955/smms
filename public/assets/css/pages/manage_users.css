@@ -1,0 +1,6 @@
+/* Manage users styles */
+body { color: var(--text); background:var(--bg); }
+.users-grid { display:flex; gap:16px }
+.users-list { width:320px; background:var(--surface); padding:12px; border-radius:8px; box-shadow:var(--shadow-sm); }
+.user-details { flex:1; background:#fff; padding:16px; border-radius:8px; color:#000 }
+.user-row { padding:8px; border-bottom:1px solid var(--muted); }

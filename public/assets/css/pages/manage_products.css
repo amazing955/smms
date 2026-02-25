@@ -1,0 +1,6 @@
+/* Manage products styles */
+body { color: var(--text); background:var(--bg); }
+.products-table { width:100%; border-collapse:collapse; }
+.products-table th, .products-table td { padding:10px; border-bottom:1px solid var(--muted); }
+.products-table th { background:transparent; color:var(--text); text-align:left }
+.product-actions .btn { margin-right:8px }

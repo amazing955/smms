@@ -1,0 +1,3 @@
+/* Page-specific overrides for approve_users.php */
+body { color: var(--text); }
+.table tr td { color: var(--text); }

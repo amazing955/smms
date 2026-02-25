@@ -1,0 +1,6 @@
+/* Financial reports styles */
+body { color: var(--text); background:var(--bg); }
+.report-controls { display:flex; gap:12px; align-items:center; margin-bottom:12px }
+.report-table { width:100%; border-collapse:collapse; background:var(--surface); border-radius:8px; overflow:hidden }
+.report-table th, .report-table td { padding:10px; border-bottom:1px solid var(--muted) }
+.export-actions { margin-left:auto }

@@ -1,0 +1,4 @@
+/* Page-specific overrides for index.php */
+/* Inherits variables from the global stylesheet */
+body { color: var(--text); }
+.container-center .card .left .logo { color: var(--accent); }

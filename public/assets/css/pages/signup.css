@@ -1,0 +1,8 @@
+/* Signup page styles */
+body { color: var(--text); background:var(--bg); }
+.signup-wrap { display:flex; align-items:center; justify-content:center; min-height:78vh; padding:20px; }
+.signup-card{max-width:640px;padding:20px;border-radius:8px;background:var(--surface);box-shadow:var(--shadow-sm)}
+.signup-card .lead{color:var(--muted)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-row .full{grid-column:1/-1}
+.btn.ghost{border:1px solid var(--muted); background:transparent}

@@ -1,0 +1,26 @@
+{
+    "CUST01": {
+        "id": "CUST01",
+        "name": "Patricia",
+        "contact": "0700355037",
+        "purchases": [
+            1771399581,
+            1772052813,
+            1772052824
+        ],
+        "points": 1103,
+        "discount": 0,
+        "created_at": "2026-02-17T21:46:46+01:00"
+    },
+    "CUST02": {
+        "id": "CUST02",
+        "name": "clinton",
+        "contact": "0765008037",
+        "purchases": [
+            1771361290
+        ],
+        "points": 501,
+        "discount": 0,
+        "created_at": "2026-02-17T21:47:33+01:00"
+    }
+}
